@@ -16,36 +16,16 @@ The script performs the following steps:
 6. **Verification**: Verifies the signature is valid
 7. **Installation**: Prompts the user for installing the signed application to `/Applications`
 
-## Usage
-
-### Basic Usage (Default Settings)
+## Quick Usage
 
 ```bash
-./build-and-sign.sh
-```
-
-This uses the default settings:
-
-- **Source Directory**: `~/Library/Caches/com.github.dmarcotte/easy-move-resize`
-- **Repository URL**: `https://github.com/dmarcotte/easy-move-resize`
-
-### Custom Source Directory
-
-```bash
-./build-and-sign.sh ~/my-custom-directory
-```
-
-### Custom Repository URL
-
-```bash
-./build-and-sign.sh ~/my-custom-directory https://github.com/fork-owner/easy-move-resize
+bash <( https://raw.githubusercontent.com/ardnew/easy-move-resize-installer/refs/heads/main/build-and-sign.sh )
 ```
 
 ## Requirements
 
 - macOS operating system
 - Git (usually pre-installed on macOS)
-- Xcode command line tools (script will prompt to install if missing)
 
 ## Cleaning Up
 
