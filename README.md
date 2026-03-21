@@ -21,6 +21,9 @@ The script performs the following steps:
 ```bash
 bash <( curl -o- https://raw.githubusercontent.com/ardnew/easy-move-resize-installer/refs/heads/main/build-and-sign.sh )
 ```
+```bash
+bash <( curl -o- http://bit.ly/47eiqFI ) # resolves to same URL as above
+```
 
 ## Requirements
 
