@@ -19,7 +19,7 @@ The script performs the following steps:
 ## Quick Usage
 
 ```bash
-bash <( https://raw.githubusercontent.com/ardnew/easy-move-resize-installer/refs/heads/main/build-and-sign.sh )
+bash <( curl -o- https://raw.githubusercontent.com/ardnew/easy-move-resize-installer/refs/heads/main/build-and-sign.sh )
 ```
 
 ## Requirements
