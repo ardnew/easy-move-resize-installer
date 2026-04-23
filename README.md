@@ -14,15 +14,13 @@ The script performs the following steps:
 4. **Certificate Management**: Checks for an existing codesigning certificate, or creates a self-signed certificate if needed, and imports it with necessary trust settings
 5. **Codesigning**: Signs the built application with the certificate
 6. **Verification**: Verifies the signature is valid
-7. **Installation**: Prompts the user for installing the signed application to `/Applications`
+7. **Override Quarantine**: Clears the `com.apple.quarantine` extended attribute (`xattr`) set on our self-signed application.
+8. **Installation**: Prompts the user for installing the signed application to `/Applications`
 
 ## Quick Usage
 
 ```bash
 bash <( curl -o- https://raw.githubusercontent.com/ardnew/easy-move-resize-installer/refs/heads/main/build-and-sign.sh )
-```
-```bash
-bash <( curl -o- http://bit.ly/47eiqFI ) # resolves to same URL as above
 ```
 
 ## Requirements
